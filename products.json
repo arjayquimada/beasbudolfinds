@@ -1,5 +1,28 @@
 [
   {
+    "code": "#06",
+    "title": "GOOJODOQ 5000mAh Mini Capsule Powerbank (Built-in Lightning + Type-C)",
+    "subtitle": "97g ultra-compact lipstick size · Built-in Lightning plug + Type-C cable loop · Charge 2 devices simultaneously",
+    "price": "₱245",
+    "originalPrice": "₱500",
+    "badge": "-51% OFF",
+    "proof": "10K+ Sold · 4.7★",
+    "category": "Tech",
+    "tags": [
+      "goojodoq",
+      "powerbank",
+      "mini powerbank",
+      "capsule",
+      "lightning",
+      "type-c",
+      "tech",
+      "bag essential",
+      "#06"
+    ],
+    "image": "assets/item-06-goojodoq-powerbank.jpg",
+    "url": "https://s.shopee.ph/4VfCzQWcCz"
+  },
+  {
     "code": "#05",
     "title": "BOYA BY-V1/V2 Wireless Lapel Microphone (iPhone / Type-C)",
     "subtitle": "One-Click Noise Cancellation · 100m 2.4GHz range · 10.5g ultra-light · Pass-through phone charging · 24-mo warranty",
@@ -8,7 +31,19 @@
     "badge": "-56% OFF",
     "proof": "10K+ Sold · 4.9★",
     "category": "Tech",
-    "tags": ["boya", "mic", "microphone", "wireless mic", "lapel", "vlogging", "creator", "iphone", "type-c", "tech", "#05"],
+    "tags": [
+      "boya",
+      "mic",
+      "microphone",
+      "wireless mic",
+      "lapel",
+      "vlogging",
+      "creator",
+      "iphone",
+      "type-c",
+      "tech",
+      "#05"
+    ],
     "image": "assets/item-05-boya-mic.jpg",
     "url": "https://s.shopee.ph/1gKwjIDGtJ"
   },
@@ -21,7 +56,18 @@
     "badge": "-58% OFF",
     "proof": "10K+ Sold · 4.9★",
     "category": "Lifestyle",
-    "tags": ["tumbler", "civago", "coffee", "mug", "ceramic liner", "insulated", "26oz", "gift", "lifestyle", "#04"],
+    "tags": [
+      "tumbler",
+      "civago",
+      "coffee",
+      "mug",
+      "ceramic liner",
+      "insulated",
+      "26oz",
+      "gift",
+      "lifestyle",
+      "#04"
+    ],
     "image": "assets/item-04-civago-tumbler.jpg",
     "url": "https://s.shopee.ph/LpXjxvWZ1"
   }
